@@ -3,27 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Machithole Tharavadu | മാച്ചിത്തോൽ തറവാട്</title>
-  <meta name="description" content="Official heritage and temple portal of Machithole Tharavadu (മാച്ചിത്തോൽ തറവാട്) — preserving sacred North Malabar traditions, Theyyam rituals, and ancestral legacy." />
+  <title>Machithol Wayanattukulavan Devasthanam | Kaliyattam 2026</title>
+  <meta name="description" content="Theyyam Kaliyattam Invitation — Machithole Tharavad, Machithol Wayanattukulavan Devasthanam, Pallichal, Cherukunnu. December 27 & 28, 2026." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Noto+Serif+Malayalam:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Serif+Malayalam:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
       --crimson: #8b1e1e;
-      --crimson-dark: #5c1111;
+      --crimson-dark: #4f0e0e;
       --gold: #d4a03c;
-      --gold-light: #f3d792;
+      --gold-light: #f5dc9c;
       --ivory: #fbf7f0;
-      --sand: #f2e8d9;
+      --sand: #f3eadc;
       --charcoal: #221c18;
-      --muted: #665a52;
-      --card-bg: #ffffff;
-      --border: #e5d7c3;
-      --shadow: 0 12px 32px rgba(34, 28, 24, 0.08);
+      --muted: #61554c;
+      --card: #ffffff;
+      --border: #e4d5bf;
+      --shadow: 0 12px 30px rgba(34, 28, 24, 0.08);
       --radius: 14px;
     }
 
@@ -59,30 +59,16 @@
     }
 
     .container {
-      width: min(1140px, 92%);
+      width: min(1040px, 92%);
       margin: 0 auto;
     }
 
-    /* Festival Countdown Bar */
-    .festival-bar {
-      background: linear-gradient(90deg, var(--crimson-dark), var(--crimson), var(--crimson-dark));
-      color: var(--gold-light);
-      font-size: 0.88rem;
-      padding: 0.6rem 1rem;
-      text-align: center;
-      border-bottom: 1px solid rgba(212, 160, 60, 0.35);
-    }
-
-    .festival-bar strong {
-      color: #fff;
-    }
-
-    /* Sticky Navbar */
+    /* Header */
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(251, 247, 240, 0.94);
+      background: rgba(251, 247, 240, 0.95);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -91,48 +77,48 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0.9rem 0;
+      padding: 0.85rem 0;
+      gap: 1rem;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 0.75rem;
+      gap: 0.7rem;
     }
 
-    .brand-emblem {
-      width: 42px;
-      height: 42px;
+    .brand-icon {
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
       background: radial-gradient(circle at 30% 30%, var(--gold), var(--crimson));
       display: grid;
       place-items: center;
       color: #fff;
-      font-size: 1.2rem;
-      box-shadow: 0 4px 12px rgba(139, 30, 30, 0.25);
+      font-size: 1.15rem;
+      flex-shrink: 0;
     }
 
     .brand-title {
-      font-size: 1.05rem;
+      font-size: 0.98rem;
       font-weight: 700;
       color: var(--crimson-dark);
-      line-height: 1.15;
+      line-height: 1.2;
     }
 
     .brand-sub {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--muted);
     }
 
     nav ul {
       display: flex;
       list-style: none;
-      gap: 1.5rem;
-      align-items: center;
+      gap: 1.4rem;
     }
 
     nav a {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 600;
       color: var(--charcoal);
       transition: color 0.2s;
@@ -147,8 +133,8 @@
       background: none;
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 0.45rem 0.7rem;
-      font-size: 1.2rem;
+      padding: 0.4rem 0.65rem;
+      font-size: 1.15rem;
       cursor: pointer;
       color: var(--crimson-dark);
     }
@@ -156,99 +142,114 @@
     /* Hero */
     .hero {
       position: relative;
-      padding: 6rem 0 5.5rem;
+      padding: 5rem 0 4.5rem;
       background:
-        radial-gradient(circle at 80% 20%, rgba(212, 160, 60, 0.22), transparent 45%),
-        radial-gradient(circle at 15% 85%, rgba(139, 30, 30, 0.35), transparent 50%),
-        linear-gradient(135deg, #2b0b0b 0%, #4d1313 48%, #1f1410 100%);
+        radial-gradient(circle at 80% 15%, rgba(212, 160, 60, 0.24), transparent 45%),
+        radial-gradient(circle at 15% 85%, rgba(139, 30, 30, 0.4), transparent 50%),
+        linear-gradient(135deg, #270909 0%, #521313 50%, #1d120e 100%);
       color: #fff;
-      overflow: hidden;
+      text-align: center;
     }
 
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-image: radial-gradient(rgba(243, 215, 146, 0.12) 1px, transparent 1px);
-      background-size: 28px 28px;
-      pointer-events: none;
+    .hero-inner {
+      max-width: 780px;
+      margin: 0 auto;
     }
 
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 760px;
-    }
-
-    .hero-badge {
-      display: inline-block;
-      padding: 0.35rem 0.9rem;
-      border: 1px solid rgba(243, 215, 146, 0.45);
-      border-radius: 999px;
+    .om-mark {
+      font-size: 1.6rem;
       color: var(--gold-light);
-      font-size: 0.85rem;
-      margin-bottom: 1.25rem;
-      background: rgba(255, 255, 255, 0.05);
-    }
-
-    .hero h1 {
-      font-size: clamp(2.1rem, 5vw, 3.6rem);
-      line-height: 1.15;
       margin-bottom: 0.6rem;
     }
 
-    .hero .ml-title {
-      font-size: clamp(1.25rem, 3vw, 1.85rem);
+    .hero-ml-top {
+      font-size: clamp(1.1rem, 2.8vw, 1.55rem);
       color: var(--gold-light);
-      margin-bottom: 1.25rem;
-      font-weight: 500;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
     }
 
-    .hero p {
+    .hero-place-ml {
+      font-size: 1rem;
+      color: rgba(255, 245, 225, 0.88);
+      margin-bottom: 1.4rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.18;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-festival-ml {
+      font-size: clamp(1.35rem, 3.2vw, 2rem);
+      color: var(--gold-light);
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+    }
+
+    .date-pill {
+      display: inline-block;
+      background: rgba(212, 160, 60, 0.16);
+      border: 1px solid rgba(245, 220, 156, 0.55);
+      border-radius: 12px;
+      padding: 0.7rem 1.35rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .date-pill .en-date {
+      font-weight: 700;
       font-size: 1.05rem;
-      color: rgba(255, 248, 240, 0.88);
+      color: #fff;
+    }
+
+    .date-pill .ml-date {
+      font-size: 0.92rem;
+      color: var(--gold-light);
+      margin-top: 0.15rem;
+    }
+
+    .hero-invite {
+      font-size: 1.02rem;
+      color: rgba(255, 248, 240, 0.9);
       max-width: 640px;
-      margin-bottom: 2rem;
+      margin: 0 auto 2rem;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.9rem;
+      justify-content: center;
+      gap: 0.85rem;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.5rem;
-      padding: 0.8rem 1.45rem;
+      gap: 0.45rem;
+      padding: 0.8rem 1.4rem;
       border-radius: 10px;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       cursor: pointer;
       border: none;
-      transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+      transition: transform 0.2s, background 0.2s;
     }
 
-    .btn-primary {
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
       background: linear-gradient(135deg, var(--gold), #b98324);
       color: #1f1410;
-      box-shadow: 0 8px 20px rgba(212, 160, 60, 0.28);
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-2px);
     }
 
     .btn-outline {
       background: rgba(255, 255, 255, 0.08);
       color: #fff;
       border: 1px solid rgba(255, 255, 255, 0.35);
-    }
-
-    .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.16);
     }
 
     .btn-crimson {
@@ -262,7 +263,7 @@
 
     /* Sections */
     section {
-      padding: 4.5rem 0;
+      padding: 4rem 0;
     }
 
     section.alt {
@@ -274,286 +275,223 @@
     .section-head {
       text-align: center;
       max-width: 680px;
-      margin: 0 auto 3rem;
+      margin: 0 auto 2.5rem;
     }
 
     .section-kicker {
       color: var(--crimson);
       font-weight: 700;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.35rem;
     }
 
     .section-head h2 {
-      font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+      font-size: clamp(1.55rem, 3.2vw, 2.2rem);
       color: var(--crimson-dark);
-      margin-bottom: 0.7rem;
+      margin-bottom: 0.4rem;
     }
 
     .section-head p {
       color: var(--muted);
     }
 
-    /* Grids & Cards */
-    .grid-2 {
+    /* Schedule Grid */
+    .schedule-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 1.75rem;
     }
 
-    .grid-3 {
+    .day-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--crimson);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: var(--shadow);
+    }
+
+    .day-header {
+      padding-bottom: 1rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .day-header h3 {
+      font-size: 1.25rem;
+      color: var(--crimson-dark);
+    }
+
+    .day-header .ml {
+      font-size: 0.95rem;
+      color: var(--crimson);
+      margin-top: 0.15rem;
+    }
+
+    .timeline {
+      list-style: none;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      gap: 0.95rem;
+    }
+
+    .timeline li {
+      display: grid;
+      grid-template-columns: 105px 1fr;
+      gap: 0.85rem;
+      align-items: start;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .timeline li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .time-badge {
+      background: rgba(139, 30, 30, 0.08);
+      color: var(--crimson-dark);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 0.3rem 0.55rem;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .event-name {
+      font-weight: 700;
+      color: var(--charcoal);
+      font-size: 0.98rem;
+    }
+
+    .event-ml {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 0.1rem;
+    }
+
+    /* Notices */
+    .notice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
       gap: 1.5rem;
     }
 
-    .card {
-      background: var(--card-bg);
+    .notice-card {
+      background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 1.6rem;
       box-shadow: var(--shadow);
-      transition: transform 0.25s, border-color 0.25s;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
     }
 
-    .card:hover {
-      transform: translateY(-4px);
-      border-color: var(--gold);
+    .notice-card.alert {
+      border-left: 5px solid #b91c1c;
+      background: #fff9f9;
     }
 
-    .card-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: rgba(139, 30, 30, 0.08);
-      color: var(--crimson);
-      display: grid;
-      place-items: center;
-      font-size: 1.4rem;
-      margin-bottom: 1rem;
+    .notice-card.sadya {
+      border-left: 5px solid var(--gold);
     }
 
-    .card h3 {
-      font-size: 1.15rem;
+    .notice-icon {
+      font-size: 1.8rem;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .notice-card h3 {
+      font-size: 1.12rem;
       color: var(--crimson-dark);
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.35rem;
     }
 
-    .card p {
-      color: var(--muted);
+    .notice-card p {
       font-size: 0.95rem;
+      color: var(--charcoal);
     }
 
-    /* Theyyam Cards */
-    .theyyam-card {
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .theyyam-tag {
-      display: inline-block;
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--crimson);
-      background: rgba(139, 30, 30, 0.09);
-      padding: 0.25rem 0.65rem;
-      border-radius: 999px;
-      margin-bottom: 0.8rem;
-      width: fit-content;
-    }
-
-    .theyyam-link {
-      margin-top: 1.1rem;
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: var(--crimson);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-    }
-
-    /* Calendar Table */
-    .calendar-list {
-      display: grid;
-      gap: 1rem;
-      max-width: 860px;
-      margin: 0 auto;
-    }
-
-    .cal-item {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-left: 5px solid var(--crimson);
-      border-radius: 12px;
-      padding: 1.25rem 1.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-
-    .cal-date {
-      font-family: "Cinzel", serif;
-      font-weight: 700;
-      color: var(--crimson-dark);
-      min-width: 170px;
-    }
-
-    .cal-info {
-      flex: 1;
-      min-width: 220px;
-    }
-
-    .cal-info h4 {
-      font-size: 1.02rem;
-      margin-bottom: 0.2rem;
-    }
-
-    .cal-info p {
+    .notice-card .ml {
       font-size: 0.9rem;
       color: var(--muted);
+      margin-top: 0.35rem;
     }
 
-    /* Visitor Guide List */
-    .guide-list {
-      list-style: none;
-      display: grid;
-      gap: 0.75rem;
-      margin-top: 0.75rem;
-    }
-
-    .guide-list li {
-      padding-left: 1.4rem;
-      position: relative;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .guide-list li::before {
-      content: "✦";
-      position: absolute;
-      left: 0;
-      color: var(--gold);
-    }
-
-    /* Contact Box */
-    .contact-box {
-      background: var(--card-bg);
+    /* Venue Card */
+    .venue-box {
+      background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 2rem;
       box-shadow: var(--shadow);
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
     }
 
-    .contact-actions {
+    .venue-box h3 {
+      font-size: 1.3rem;
+      color: var(--crimson-dark);
+      margin-bottom: 0.3rem;
+    }
+
+    .venue-box .venue-ml {
+      color: var(--crimson);
+      font-size: 1.02rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .venue-address {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .venue-actions {
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 0.85rem;
-      margin-top: 1.3rem;
     }
 
     .copy-feedback {
+      margin-top: 0.7rem;
       font-size: 0.88rem;
-      color: #1b6b3a;
       font-weight: 600;
-      margin-top: 0.65rem;
-      min-height: 1.3rem;
-    }
-
-    /* Modal */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(20, 12, 10, 0.72);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-      z-index: 200;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal {
-      background: var(--ivory);
-      border: 1px solid var(--gold);
-      border-radius: 16px;
-      max-width: 560px;
-      width: 100%;
-      padding: 2rem;
-      position: relative;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
-    }
-
-    .modal-close {
-      position: absolute;
-      top: 1rem;
-      right: 1rem;
-      background: none;
-      border: none;
-      font-size: 1.5rem;
-      cursor: pointer;
-      color: var(--muted);
-    }
-
-    .modal h3 {
-      color: var(--crimson-dark);
-      font-size: 1.45rem;
-      margin-bottom: 0.25rem;
-    }
-
-    .modal .ml-sub {
-      color: var(--crimson);
-      margin-bottom: 1rem;
-      font-size: 1rem;
-    }
-
-    .modal p {
-      color: var(--charcoal);
-      margin-bottom: 0.9rem;
-      font-size: 0.96rem;
+      color: #1b6b3a;
+      min-height: 1.25rem;
     }
 
     /* Footer */
     footer {
       background: #1f1410;
-      color: rgba(255, 248, 240, 0.78);
-      padding: 2.5rem 0;
+      color: rgba(255, 248, 240, 0.8);
+      padding: 2.2rem 0;
       text-align: center;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       border-top: 3px solid var(--gold);
     }
 
     footer .ml {
       color: var(--gold-light);
-      font-size: 1.05rem;
-      margin-bottom: 0.4rem;
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
     }
 
     /* Responsive */
-    @media (max-width: 860px) {
-      .grid-3 {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .grid-2 {
+    @media (max-width: 820px) {
+      .schedule-grid,
+      .notice-grid {
         grid-template-columns: 1fr;
       }
     }
 
-    @media (max-width: 680px) {
-      .grid-3 {
-        grid-template-columns: 1fr;
-      }
-
+    @media (max-width: 640px) {
       .menu-btn {
         display: block;
       }
@@ -566,30 +504,31 @@
         right: 0;
         background: var(--ivory);
         flex-direction: column;
-        padding: 1.25rem;
+        padding: 1.1rem 1.5rem;
         border-bottom: 1px solid var(--border);
-        gap: 1rem;
+        gap: 0.9rem;
       }
 
       nav ul.show {
         display: flex;
+      }
+
+      .timeline li {
+        grid-template-columns: 92px 1fr;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- Festival Countdown Banner -->
-
-
-  <!-- Navigation -->
+  <!-- Header -->
   <header>
     <div class="container nav-wrap">
       <a href="#top" class="brand">
-        <div class="brand-emblem">🪔</div>
+        <div class="brand-icon">🪔</div>
         <div>
-          <div class="brand-title">Machithole Tharavadu</div>
-          <div class="brand-sub ml">മാച്ചിത്തോൽ തറവാട്</div>
+          <div class="brand-title">Machithole Tharavad</div>
+          <div class="brand-sub ml">മാച്ചിത്തോൽ വയനാട്ടുകുലവൻ ദേവസ്ഥാനം</div>
         </div>
       </a>
 
@@ -597,225 +536,213 @@
 
       <nav>
         <ul id="navLinks">
-          <li><a href="#about">Heritage</a></li>
-          <li><a href="#theyyam">Theyyam</a></li>
-          <li><a href="#calendar">Festivals</a></li>
-          <li><a href="#visitor-guide">Visitor Guide</a></li>
-          <li><a href="#contact">Location</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#notices">Important Info</a></li>
+          <li><a href="#venue">Location</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- Hero -->
+  <!-- Hero Invitation -->
   <section class="hero" id="top">
-    <div class="container hero-content">
-      <span class="hero-badge">North Malabar Ancestral Heritage &amp; Sacred Grove</span>
-      <h1>Machithole Tharavadu</h1>
-      <div class="ml-title ml">മാച്ചിത്തോൽ തറവാട്</div>
-      <p>
-        A sacred ancestral home rooted in the living spiritual traditions of North Kerala —
-        preserving centuries-old Theyyam rituals, temple architecture, and family heritage across generations.
+    <div class="container hero-inner">
+      <div class="om-mark">ॐ</div>
+      <div class="hero-ml-top ml">മാച്ചിത്തോൽ വയനാട്ടുകുലവൻ ദേവസ്ഥാനം</div>
+      <div class="hero-place-ml ml">പള്ളിച്ചാൽ, ചെറുകുന്ന്</div>
+
+      <h1>Theyyam Kaliyattam Invitation</h1>
+      <div class="hero-festival-ml ml">കളിയാട്ട മഹോത്സവം</div>
+
+      <div class="date-pill">
+        <div class="en-date">Sunday, 27th &amp; Monday, 28th December 2026</div>
+        <div class="ml-date ml">2026 ഡിസംബർ 27, 28 (1202 ധനു 11, 12) ഞായർ, തിങ്കൾ</div>
+      </div>
+
+      <p class="hero-invite">
+        With the blessings of the Almighty and our ancestors, we cordially invite you and your family to grace the Theyyam Kaliyattam at our Tharavad.
       </p>
+
       <div class="hero-actions">
-        <a href="#theyyam" class="btn btn-primary">Explore Theyyam Traditions</a>
-        <a href="#contact" class="btn btn-outline">Plan Your Visit</a>
+        <a href="#schedule" class="btn btn-gold">View Ritual Schedule</a>
+        <a
+          href="https://maps.app.goo.gl/waobq87qcTfq122f9?g_st=ipc"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline"
+        >
+          📍 Open Location in Maps
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- About & Sacred Architecture -->
-  <section id="about">
+  <!-- Ritual Schedule -->
+  <section id="schedule">
     <div class="container">
       <div class="section-head">
-        <div class="section-kicker">Heritage &amp; Architecture</div>
-        <h2>The Sacred Spaces of Machithole</h2>
-        <p>
-          Built in harmony with North Malabar's traditional vernacular style, the Tharavadu blends ancestral living spaces with consecrated shrines.
+        <div class="section-kicker">Program Schedule</div>
+        <h2>Kaliyattam Ritual Timings</h2>
+        <p class="ml">2026 ഡിസംബർ 27, 28 (1202 ധനു 11, 12)</p>
+      </div>
+
+      <div class="schedule-grid">
+        <!-- Day 1 -->
+        <article class="day-card">
+          <div class="day-header">
+            <h3>27th December, Sunday</h3>
+            <div class="ml">2026 ഡിസംബർ 27 ഞായർ</div>
+          </div>
+
+          <ul class="timeline">
+            <li>
+              <span class="time-badge">4:30 pm</span>
+              <div>
+                <div class="event-name">Kaliyattam begins</div>
+                <div class="event-ml ml">കളിയാട്ടം തിടങ്ങൽ</div>
+              </div>
+            </li>
+            <li>
+              <span class="time-badge">6:30 pm</span>
+              <div>
+                <div class="event-name">Kandanar Kelan Vellattam</div>
+                <div class="event-ml ml">കണ്ടനാർ കേളൻ വെള്ളാട്ടം</div>
+              </div>
+            </li>
+            <li>
+              <span class="time-badge">8:30 pm</span>
+              <div>
+                <div class="event-name">Thondachan Vellattam</div>
+                <div class="event-ml ml">തൊണ്ടച്ചൻ വെള്ളാട്ടം</div>
+              </div>
+            </li>
+            <li>
+              <span class="time-badge">10:00 pm</span>
+              <div>
+                <div class="event-name">Kudiveeran Thottam &amp; Payattu</div>
+                <div class="event-ml ml">കുടിവീരൻ തോറ്റവും പയറ്റും</div>
+              </div>
+            </li>
+            <li>
+              <span class="time-badge">11:30 pm</span>
+              <div>
+                <div class="event-name">Vishnumoorthi Thottam</div>
+                <div class="event-ml ml">വിഷ്ണുമൂർത്തി തോറ്റം</div>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Day 2 -->
+        <article class="day-card">
+          <div class="day-header">
+            <h3>28th December, Monday</h3>
+            <div class="ml">2026 ഡിസംബർ 28 തിങ്കൾ</div>
+          </div>
+
+          <ul class="timeline">
+            <li>
+              <span class="time-badge">2:00 am</span>
+              <div>
+                <div class="event-name">Kudiveeran Daivam Purappad</div>
+                <div class="event-ml ml">കുടിവീരൻ ദൈവം പുറപ്പാട്</div>
+              </div>
+            </li>
+            <li>
+              <span class="time-badge">4:00 am</span>
+              <div>
+                <div class="event-name">Kandanar Kelan Daivam Purappad</div>
+                <div class="event-ml ml">കണ്ടനാർ കേളൻ ദൈവം പുറപ്പാട്</div>
+              </div>
+            </li>
+            <li>
+              <span class="time-badge">6:00 am</span>
+              <div>
+                <div class="event-name">Thondachan Daivam Purappad</div>
+                <div class="event-ml ml">തൊണ്ടച്ചൻ ദൈവം പുറപ്പാട്</div>
+              </div>
+            </li>
+            <li>
+              <span class="time-badge">7:00 am</span>
+              <div>
+                <div class="event-name">Vishnumoorthi Purappad</div>
+                <div class="event-ml ml">വിഷ്ണുമൂർത്തി പുറപ്പാട്</div>
+              </div>
+            </li>
+            <li>
+              <span class="time-badge">8:00 am</span>
+              <div>
+                <div class="event-name">Gulikan Daivam Purappad</div>
+                <div class="event-ml ml">ഗുളികൻ ദൈവം പുറപ്പാട്</div>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Important Notices -->
+  <section class="alt" id="notices">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-kicker">Notice</div>
+        <h2>Prasad Sadya &amp; Guidelines</h2>
+      </div>
+
+      <div class="notice-grid">
+        <div class="notice-card sadya">
+          <div class="notice-icon">🍛</div>
+          <div>
+            <h3>Prasad Sadya</h3>
+            <p><strong>Sunday, 27th December 2026 — 8:00 pm to 10:00 pm</strong></p>
+            <p class="ml">2026 ഡിസംബർ 27 ഞായറാഴ്ച രാത്രി 8 മണി മുതൽ 10 മണി വരെ പ്രസാദ സദ്യ ഉണ്ടായിരിക്കുന്നതാണ്.</p>
+          </div>
+        </div>
+
+        <div class="notice-card alert">
+          <div class="notice-icon">📵</div>
+          <div>
+            <h3>Photography &amp; Videography Prohibited</h3>
+            <p><strong>Photography and videography are strictly prohibited.</strong></p>
+            <p class="ml">ഫോട്ടോഗ്രാഫി / വീഡിയോഗ്രാഫി കർശനമായി നിരോധിച്ചിരിക്കുന്നു.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Venue & Location -->
+  <section id="venue">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-kicker">Venue</div>
+        <h2>Location &amp; Directions</h2>
+      </div>
+
+      <div class="venue-box">
+        <h3>Machithole Tharavad</h3>
+        <div class="venue-ml ml">മാച്ചിത്തോൽ വയനാട്ടുകുലവൻ ദേവസ്ഥാനം, പള്ളിച്ചാൽ, ചെറുകുന്ന്</div>
+        <p class="venue-address" id="addressText">
+          Machithole Tharavad,<br />
+          Machithol Wayanattukulavan Devasthanam,<br />
+          Pallichal, Cherukunnu
         </p>
-      </div>
 
-      <div class="grid-3">
-        <article class="card">
-          <div class="card-icon">🏛️</div>
-          <h3>Palliyara (Sacred Shrine)</h3>
-          <p>
-            The spiritual heart of the Tharavadu where ancestral deities and sacred emblems are revered with daily evening lamps (Sandhya Deepam) and seasonal offerings.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🌿</div>
-          <h3>Kavu (Sacred Grove)</h3>
-          <p>
-            An untouched patch of native biodiversity surrounding the shrine, honoring the ancient ecological and spiritual bond between land, ancestors, and nature.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🔥</div>
-          <h3>Kalari &amp; Courtyard</h3>
-          <p>
-            The wide red-earth courtyard illuminated by oil lamps and torches during Kaliyattam nights, welcoming devotees and family members from near and far.
-          </p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Theyyam Section -->
-  <section class="alt" id="theyyam">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-kicker">Living Ritual Art</div>
-        <h2>Sacred Theyyams &amp; Deities</h2>
-        <p>
-          Click any card below to learn more about the traditions, rituals, and significance observed during the annual Kaliyattam.
-        </p>
-      </div>
-
-      <div class="grid-3">
-        <article class="card theyyam-card" data-key="vishnumoorthi">
-          <div>
-            <span class="theyyam-tag">Fierce Protector</span>
-            <h3>Vishnumoorthi</h3>
-            <p>Revered as a powerful protector deity, performed amidst rhythmic chenda beats and dramatic firelight rituals.</p>
-          </div>
-          <span class="theyyam-link">View details →</span>
-        </article>
-
-        <article class="card theyyam-card" data-key="bhagavathi">
-          <div>
-            <span class="theyyam-tag">Mother Goddess</span>
-            <h3>Tharavadu Bhagavathi</h3>
-            <p>The presiding guardian mother of the lineage, invoked for family harmony, prosperity, and protection from misfortune.</p>
-          </div>
-          <span class="theyyam-link">View details →</span>
-        </article>
-
-        <article class="card theyyam-card" data-key="gulikan">
-          <div>
-            <span class="theyyam-tag">Guardian Spirit</span>
-            <h3>Gulikan Theyyam</h3>
-            <p>An energetic and deeply respected guardian presence known for swift movements, distinctive face painting, and blessings.</p>
-          </div>
-          <span class="theyyam-link">View details →</span>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Festivals & Ritual Calendar -->
-  <section id="calendar">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-kicker">Annual Observances</div>
-        <h2>Festivals &amp; Ritual Calendar</h2>
-        <p>Key spiritual gatherings observed at Machithole Tharavadu throughout the Malayalam calendar year.</p>
-      </div>
-
-      <div class="calendar-list">
-        <div class="cal-item">
-          <div class="cal-date">Kumbham / Meenam<br /><small>(Feb – Mar)</small></div>
-          <div class="cal-info">
-            <h4>Annual Kaliyattam Mahotsavam</h4>
-            <p>Two-day grand Theyyam festival featuring Thottam, Vellattam, main Theyyam performances, and Annadanam.</p>
-          </div>
+        <div class="venue-actions">
+          <a
+            href="https://maps.app.goo.gl/waobq87qcTfq122f9?g_st=ipc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-gold"
+          >
+            📍 Open in Google Maps
+          </a>
+          <button type="button" class="btn btn-crimson" id="copyBtn">
+            📋 Copy Venue Address
+          </button>
         </div>
-
-        <div class="cal-item">
-          <div class="cal-date">Karkidakam<br /><small>(Jul – Aug)</small></div>
-          <div class="cal-info">
-            <h4>Ramayana Masam &amp; Ancestral Offerings</h4>
-            <p>Evening recitals, lighting of traditional lamps, and special prayers for family elders and ancestors.</p>
-          </div>
-        </div>
-
-        <div class="cal-item">
-          <div class="cal-date">Thulam 10<br /><small>(Late Oct)</small></div>
-          <div class="cal-info">
-            <h4>Puthari &amp; Season Opening</h4>
-            <p>Harvest thanksgiving rituals marking the beginning of the auspicious Theyyam season across North Malabar.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Visitor Guide -->
-  <section class="alt" id="visitor-guide">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-kicker">Devotee Information</div>
-        <h2>Visitor Guide &amp; Etiquette</h2>
-        <p>To help preserve the sanctity and peaceful atmosphere of the Tharavadu, visitors are kindly requested to follow these guidelines.</p>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <h3>Darshan &amp; Timings</h3>
-          <ul class="guide-list">
-            <li><strong>Evening Lamp (Sandhya Deepam):</strong> Daily 6:00 PM – 7:30 PM.</li>
-            <li><strong>Festival Days (Kaliyattam):</strong> Open throughout the day and night according to ritual schedules.</li>
-            <li><strong>Annadanam:</strong> Traditional community meals are served during the annual festival.</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <h3>Dress Code &amp; Conduct</h3>
-          <ul class="guide-list">
-            <li>Modest traditional attire (mundu, saree, churidar, or simple modest wear) is encouraged inside the shrine premises.</li>
-            <li>Footwear must be removed before entering the inner courtyard and Palliyara surroundings.</li>
-            <li>Please maintain silence during prayers and avoid flash photography during sacred Theyyam rituals.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Location & Contact -->
-  <section id="contact">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-kicker">Reach Us</div>
-        <h2>Location &amp; Contact</h2>
-        <p>Visit Machithole Tharavadu or connect with the Tharavadu committee for festival dates and family gatherings.</p>
-      </div>
-
-      <div class="grid-2">
-        <div class="contact-box">
-          <h3>Tharavadu Address</h3>
-          <!-- Update the address below with your exact village, post office, district, and PIN code -->
-          <p id="addressText" style="margin-top: 0.6rem; color: var(--muted);">
-            Machithole Tharavadu,<br />
-            North Malabar, Kerala, India
-          </p>
-
-          <div class="contact-actions">
-            <button class="btn btn-crimson" id="copyBtn" type="button">📋 Copy Address</button>
-            <a
-              class="btn btn-primary"
-              href="https://www.google.com/maps/search/?api=1&query=Machithole+Tharavadu+Kerala"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              📍 Open in Google Maps
-            </a>
-          </div>
-          <div class="copy-feedback" id="copyFeedback"></div>
-        </div>
-
-        <div class="contact-box">
-          <h3>Committee &amp; Inquiries</h3>
-          <p style="margin-top: 0.6rem; color: var(--muted);">
-            For Vazhipadu bookings, Kaliyattam schedules, or Tharavadu family directory updates, please reach out to the committee office.
-          </p>
-          <ul class="guide-list" style="margin-top: 1rem;">
-            <!-- Replace with your actual contact details -->
-            <li><strong>Phone:</strong> +91 98XXX XXXXX</li>
-            <li><strong>Email:</strong> contact@machitholetharavadu.org</li>
-          </ul>
-        </div>
+        <div class="copy-feedback" id="copyFeedback"></div>
       </div>
     </div>
   </section>
@@ -823,27 +750,13 @@
   <!-- Footer -->
   <footer>
     <div class="container">
-      <div class="ml">മാച്ചിത്തോൽ തറവാട്</div>
-      <p>© <span id="year"></span> Machithole Tharavadu Heritage Portal. All rights reserved.</p>
+      <div class="ml">മാച്ചിത്തോൽ വയനാട്ടുകുലവൻ ദേവസ്ഥാനം • പള്ളിച്ചാൽ, ചെറുകുന്ന്</div>
+      <p>Machithole Tharavad — Theyyam Kaliyattam 2026</p>
     </div>
   </footer>
 
-  <!-- Theyyam Detail Modal -->
-  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal">
-      <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
-      <h3 id="modalTitle"></h3>
-      <div class="ml ml-sub" id="modalMl"></div>
-      <p id="modalDesc"></p>
-      <p><strong>Ritual Highlight:</strong> <span id="modalRitual"></span></p>
-    </div>
-  </div>
-
   <script>
-    // 1. Dynamic Footer Year
-    document.getElementById("year").textContent = new Date().getFullYear();
-
-    // 2. Mobile Navigation Toggle
+    // Mobile Menu Toggle
     const menuBtn = document.getElementById("menuBtn");
     const navLinks = document.getElementById("navLinks");
     menuBtn.addEventListener("click", () => {
@@ -853,84 +766,17 @@
       link.addEventListener("click", () => navLinks.classList.remove("show"));
     });
 
-    // 3. Kaliyattam Countdown (Update the month/day below to your exact festival date)
-    function updateCountdown() {
-      const now = new Date();
-      let targetYear = now.getFullYear();
-      // Example: March 15 each year (Month is 0-indexed: 2 = March)
-      let festivalDate = new Date(targetYear, 2, 15, 6, 0, 0);
-      if (now > festivalDate) {
-        festivalDate = new Date(targetYear + 1, 2, 15, 6, 0, 0);
-      }
-      const diff = festivalDate - now;
-      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-      document.getElementById("countdownText").textContent =
-        `${days} days, ${hours} hrs remaining (Next Kaliyattam: ${festivalDate.toDateString()})`;
-    }
-    updateCountdown();
-    setInterval(updateCountdown, 60000);
-
-    // 4. Interactive Theyyam Modal
-    const theyyamData = {
-      vishnumoorthi: {
-        title: "Vishnumoorthi Theyyam",
-        ml: "വിഷ്ണുമൂർത്തി തെയ്യം",
-        desc: "Vishnumoorthi represents the fierce Narasimha incarnation of Lord Vishnu, widely revered across North Malabar as a protector of truth and devotees.",
-        ritual: "Accompanied by intense chenda drumming, sacred fire embers (Meleri in select shrines), and heartfelt blessings for devotees."
-      },
-      bhagavathi: {
-        title: "Tharavadu Bhagavathi",
-        ml: "തറവാട് ഭഗവതി",
-        desc: "The ancestral mother deity who watches over the lineage, ensuring protection, prosperity, and unity among generations of the Tharavadu.",
-        ritual: "Graceful rhythmic steps, ornate mudi (headgear), and traditional turmeric-kumkum prasadham distribution."
-      },
-      gulikan: {
-        title: "Gulikan Theyyam",
-        ml: "ഗുളികൻ തെയ്യം",
-        desc: "A powerful guardian deity associated with Lord Shiva, invoked to ward off negative energies and safeguard the sacred grounds.",
-        ritual: "Distinctive mask/facial art, agile leaps, and protective blessings around the courtyard."
-      }
-    };
-
-    const modalBackdrop = document.getElementById("modalBackdrop");
-    const modalClose = document.getElementById("modalClose");
-
-    document.querySelectorAll(".theyyam-card").forEach((card) => {
-      card.addEventListener("click", () => {
-        const info = theyyamData[card.dataset.key];
-        if (!info) return;
-        document.getElementById("modalTitle").textContent = info.title;
-        document.getElementById("modalMl").textContent = info.ml;
-        document.getElementById("modalDesc").textContent = info.desc;
-        document.getElementById("modalRitual").textContent = info.ritual;
-        modalBackdrop.classList.add("open");
-      });
-    });
-
-    function closeModal() {
-      modalBackdrop.classList.remove("open");
-    }
-
-    modalClose.addEventListener("click", closeModal);
-    modalBackdrop.addEventListener("click", (e) => {
-      if (e.target === modalBackdrop) closeModal();
-    });
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeModal();
-    });
-
-    // 5. One-Click Copy Address
+    // Copy Venue Address
     const copyBtn = document.getElementById("copyBtn");
     const copyFeedback = document.getElementById("copyFeedback");
     copyBtn.addEventListener("click", async () => {
       const address = document.getElementById("addressText").innerText.trim();
       try {
         await navigator.clipboard.writeText(address);
-        copyFeedback.textContent = "✓ Address copied to clipboard.";
+        copyFeedback.textContent = "✓ Venue address copied to clipboard.";
         setTimeout(() => (copyFeedback.textContent = ""), 3000);
       } catch {
-        copyFeedback.textContent = "Unable to copy automatically. Please copy the address manually.";
+        copyFeedback.textContent = "Please copy the address manually.";
       }
     });
   </script>
